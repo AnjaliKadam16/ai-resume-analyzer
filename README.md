@@ -55,13 +55,3 @@ AI Resume Analyzser/
 └── README.md
 ```
 
-## Interview talking points (e.g. Comau)
-
-1. **Pipeline**: upload → extract text → NLP preprocess → skill extraction → TF-IDF similarity → weighted score.
-2. **Why TF-IDF**: lightweight, explainable, no API keys; good baseline for document similarity.
-3. **Skill lexicon**: includes manufacturing/automation terms (PLC, robotics, SCADA) relevant to industrial employers.
-4. **Extensions**: LLM-based rewriting, ATS PDF parsing, multi-language resumes, user-defined skill lists.
-
-## License
-
-MIT — use freely for portfolio and interviews.
